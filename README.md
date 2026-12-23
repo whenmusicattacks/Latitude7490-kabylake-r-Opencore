@@ -11,3 +11,5 @@ Undervolt offsets on my sample are 85 for cpu/cache, 77 for system agent and 115
 Geekbench 7 result:
 
 https://browser.geekbench.com/v7/cpu/1142282
+
+Please guys STOP ENABLING DELL SENSORS by default on your hackintosh. It's a debug kext that kills your performance.
